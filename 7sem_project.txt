@@ -1,0 +1,12 @@
+VS CODE TERMINAL COMMANDS-
+
+1.
+python -m venv venv
+
+
+2.
+pip install streamlit tensorflow Pillow numpy
+
+
+3.
+streamlit run app.py
